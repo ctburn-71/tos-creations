@@ -1076,6 +1076,75 @@ label[for="my-books-testing"] {
   .gallery-card .tile-footer {
     color:#d5ad72; font-size:12px; font-weight:600; margin:10px 0 0;
   }
+  
+/* CIRCUIT RUSH — TEMPORARY FULL-WIDTH CARD */
+
+.app-gallery #circuit-rush {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 115px minmax(0, 1fr);
+  column-gap: 26px;
+  row-gap: 8px;
+  align-content: start;
+}
+
+/* Robot artwork on the left */
+.app-gallery #circuit-rush > .gallery-icon {
+  grid-column: 1;
+  grid-row: 1 / span 5;
+  width: 115px;
+  height: 115px;
+  margin: 0;
+}
+
+/* All text on the right */
+.app-gallery #circuit-rush > h3,
+.app-gallery #circuit-rush > p,
+.app-gallery #circuit-rush > .gallery-status {
+  grid-column: 2;
+  margin-bottom: 0;
+}
+
+.app-gallery #circuit-rush > h3 {
+  margin-top: 0;
+}
+
+.app-gallery #circuit-rush > p {
+  margin-top: 0;
+}
+
+/* Development status */
+.app-gallery #circuit-rush > .gallery-status {
+  margin-top: 6px;
+  padding-top: 0;
+}
+
+/* Tagline */
+.app-gallery #circuit-rush > .tile-footer {
+  margin: 0;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .app-gallery #circuit-rush {
+    grid-template-columns: 1fr;
+  }
+
+  .app-gallery #circuit-rush > .gallery-icon {
+    grid-column: 1;
+    grid-row: auto;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 8px;
+  }
+
+  .app-gallery #circuit-rush > h3,
+  .app-gallery #circuit-rush > p,
+  .app-gallery #circuit-rush > .gallery-status {
+    grid-column: 1;
+  }
+}
+
 </style>
 
 <div class="app-gallery">
