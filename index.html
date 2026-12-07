@@ -1146,6 +1146,42 @@ label[for="my-books-testing"] {
   }
 }
 
+/* CIRCUIT RUSH — ALIGNED ACTION BUTTONS */
+
+.app-gallery #circuit-rush > .tile-action,
+.app-gallery #circuit-rush > .tile-links,
+.app-gallery #circuit-rush > .tile-footer {
+  grid-column: 2;
+}
+
+/* Support and Privacy: equal widths */
+.app-gallery #circuit-rush > .tile-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.app-gallery #circuit-rush > .tile-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 12px;
+  text-align: center;
+  white-space: normal;
+}
+
+/* Keep the layout mobile-friendly */
+@media (max-width: 600px) {
+  .app-gallery #circuit-rush > .tile-action,
+  .app-gallery #circuit-rush > .tile-links,
+  .app-gallery #circuit-rush > .tile-footer {
+    grid-column: 1;
+  }
+}
+
 </style>
 
 <div class="app-gallery">
