@@ -1199,6 +1199,90 @@ label[for="my-books-testing"] {
   }
 }
 
+/* UNSUPERVISED — MATCH CIRCUIT RUSH CARD */
+
+.app-gallery #unsupervised {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 115px minmax(0, 1fr);
+  column-gap: 26px;
+  row-gap: 8px;
+  align-content: start;
+}
+
+.app-gallery #unsupervised > .gallery-icon {
+  grid-column: 1;
+  grid-row: 1 / span 5;
+  width: 115px;
+  height: 115px;
+  margin: 0;
+}
+
+.app-gallery #unsupervised > h3,
+.app-gallery #unsupervised > p,
+.app-gallery #unsupervised > .gallery-status,
+.app-gallery #unsupervised > .tile-action,
+.app-gallery #unsupervised > .tile-links {
+  grid-column: 2;
+}
+
+.app-gallery #unsupervised > h3,
+.app-gallery #unsupervised > p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.app-gallery #unsupervised > .gallery-status {
+  margin-top: 6px;
+  padding-top: 0;
+}
+
+.app-gallery #unsupervised > .tile-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.app-gallery #unsupervised > .tile-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 12px;
+  text-align: center;
+  white-space: normal;
+}
+
+.app-gallery #unsupervised > .tile-footer {
+  margin: 0;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .app-gallery #unsupervised {
+    grid-template-columns: 1fr;
+  }
+
+  .app-gallery #unsupervised > .gallery-icon {
+    grid-column: 1;
+    grid-row: auto;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 8px;
+  }
+
+  .app-gallery #unsupervised > h3,
+  .app-gallery #unsupervised > p,
+  .app-gallery #unsupervised > .gallery-status,
+  .app-gallery #unsupervised > .tile-action,
+  .app-gallery #unsupervised > .tile-links {
+    grid-column: 1;
+  }
+}
+
 </style>
 
 <!-- TOS CREATIONS APP GALLERY -->
@@ -1708,8 +1792,6 @@ label[for="my-books-testing"] {
 </article>
 <!-- END CIRCUIT RUSH -->
 
-
-</div>
 
     <!-- CR-01 & JR. UNSUPERVISED -->
 <article class="gallery-card" id="unsupervised">
