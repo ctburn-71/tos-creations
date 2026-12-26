@@ -8,7 +8,7 @@
   <title>Revival Creek Development Journey | TOS Creations</title>
 
   <meta name="description"
-    content="Follow the weekly development journey of Revival Creek Homesteader, an original rural town rebuilding game from TOS Creations.">
+    content="Follow Revival Creek Homesteader from its first farmhouse to a working Appalachian farm, livestock economy, changing seasons, and the evolving Living Book.">
 
   <style>
     * { box-sizing: border-box; }
@@ -141,6 +141,19 @@
       color: #98a7b8;
     }
 
+    .editor-note {
+      padding: 16px 20px;
+      margin: 20px 0 8px;
+      border-left: 3px solid #d5ad72;
+      border-radius: 8px;
+      background: rgba(213,173,114,.06);
+    }
+
+    .milestone {
+      color: #e9c795;
+      font-weight: 700;
+    }
+
     footer {
       text-align: center;
       margin-top: 55px;
@@ -177,7 +190,7 @@
     <p class="muted">
       Development began: November 1, 2026
       <br>
-      Current status: In Active Development
+      Current status: In Active Development · Updated December 25, 2026
       <br>
       Platform focus: Mobile
     </p>
@@ -239,6 +252,13 @@
     <p>
       Explore the progress, challenges, and milestones
       as Revival Creek grows from an idea into a playable world.
+    </p>
+
+    <p class="editor-note muted">
+      The entries below preserve the story of development as it happened.
+      Earlier notes describe what was planned <em>at that time</em>; the newest
+      entries and Development Progress section reflect what has since been built.
+      All gameplay shown remains part of an active work in progress.
     </p>
 
     <!-- WEEK 1 -->
@@ -1517,6 +1537,272 @@
 </details>
 <!-- END WEEK 4 -->
 
+
+    <!-- LATE NOVEMBER / EARLY DECEMBER -->
+    <details class="week">
+      <summary>
+        Late November–Early December 2026<br>
+        From a Beautiful Town to a Working Homestead
+      </summary>
+      <div class="week-content">
+        <p>
+          Once the town, creek, houses, and opening story had taken shape,
+          our attention shifted to a bigger question: could Pete actually
+          make a living here? We began connecting the places players could
+          explore to work they could perform and resources they had to earn.
+        </p>
+
+        <h3>One Growing World</h3>
+        <p>
+          The farmhouse, town, southern creek, roads, fields, buildings,
+          weather, and opening story were brought together in an integrated
+          playable scene. Different development starting locations made
+          it easier to review the expanding countryside without resetting
+          existing progress.
+        </p>
+
+        <h3>Money That Must Be Earned</h3>
+        <p>
+          Revival Creek's economy gained paid work, durable transactions,
+          and safeguards against collecting the same payment twice. Pete
+          could repair a fence near Community Hall, deliver feed sacks, and
+          maintain roadside areas for legitimate earnings.
+        </p>
+        <p>
+          During personal playtesting, we also learned that a job should
+          be easy to <em>understand</em>, even when the work itself is a challenge.
+          Clearer notices, business signs, destination guidance, and a
+          work card made the town easier to navigate.
+        </p>
+        <p class="gold">
+          For the first time, Pete had more than a place to live.
+          He had work to do, bills to pay, and a reason to visit town.
+        </p>
+
+        <h3>The First Working Chicken Coop</h3>
+        <p>
+          Pete's homestead gained a fenced chicken run, nesting areas,
+          water, and feed. Three laying hens could be purchased through
+          Eli at Feed &amp; Seed. Their care, egg production, collection,
+          storage, and sales became part of the same persistent economy.
+        </p>
+
+        <h3>A Real Vegetable Garden</h3>
+        <p>
+          Four raised beds and a cold frame introduced cabbage, kale,
+          spinach, and carrots. Pete could buy seeds, prepare beds, plant,
+          water, inspect crops, and handle genuine harvests when growing
+          conditions allowed. The cold frame offers limited protection;
+          it isn't a magical greenhouse that makes every crop grow in winter.
+        </p>
+        <p>
+          Player feedback led to a simple but important change: if the
+          game tells Pete to see Eli, Eli should actually help him.
+          Seed, hen, and feed purchases became available directly through
+          conversation, and planting began showing a clear
+          <span class="milestone">“PLANTED &amp; SAVED”</span> confirmation.
+        </p>
+        <p class="statement">
+          Every package of seeds, every egg, and every earned dollar
+          gives the homestead another reason to exist.
+        </p>
+      </div>
+    </details>
+
+    <!-- DECEMBER FOOD AND LIVESTOCK -->
+    <details class="week">
+      <summary>
+        December 2026 — Growing the Farm<br>
+        Food Preservation, Rowan, Hazel, Clover &amp; Rusty
+      </summary>
+      <div class="week-content">
+        <p>
+          The farm grew beyond crops and chickens. This phase brought
+          practical food storage and two additional kinds of livestock,
+          with care, costs, and consequences connected to Pete's progress.
+        </p>
+
+        <h3>Preparing Food for the Seasons</h3>
+        <p>
+          A farmhouse pantry, root cellar, and egg icebox gave harvested
+          food a proper place to go. Storage capacity, freshness, spoilage,
+          ice requirements, and retrieval matter. A small preservation
+          workflow also allows suitable carrots and kale to become
+          packaged products that can be stored or sold.
+        </p>
+
+        <h3>Rowan Comes Home</h3>
+        <p>
+          One of the most memorable personal playtests was purchasing
+          <strong>Rowan</strong>, Pete's first beef steer. Unlike a decorative
+          farm animal, Rowan has an identity, needs feed and water, responds
+          to care, and develops over time. The cattle operation also added
+          <strong>Hazel</strong>, a purchasable dairy cow with a finite
+          milk-production period, milking interactions, cold storage, and
+          milk sales.
+        </p>
+        <p>
+          The first cattle models worked, but looked too cartoon-like.
+          We returned to Blender for more anatomically believable animals,
+          with articulated legs, better proportions, and improved walking,
+          grazing, drinking, and resting movement. That visual upgrade
+          received personal gameplay approval.
+        </p>
+
+        <h3>A Hog Pen with a Purpose</h3>
+        <p>
+          Two more animals joined the possibilities for Pete's farm:
+          <strong>Clover</strong>, a Berkshire-inspired hog, and
+          <strong>Rusty</strong>, a Duroc-inspired hog. Their fenced pen has
+          shelter, feeding, watering, bedding, a wallow, and manure care.
+          Genuine care and elapsed time determine when an animal can be
+          sold; nothing becomes market-ready overnight.
+        </p>
+        <p>
+          Both the cattle and hog operations were built with durable
+          ownership and save protection. Personal testing approved the
+          hog operation, including the animals' appearance and interactions.
+        </p>
+        <p class="statement">
+          Pete's farm was no longer just fields and buildings.
+          It had animals depending on him every day.
+        </p>
+      </div>
+    </details>
+
+    <!-- DECEMBER 15-16 HAYMAKING -->
+    <details class="week">
+      <summary>
+        December 15–16, 2026<br>
+        A Tractor, a Hayfield, and the First Winter Snow
+      </summary>
+      <div class="week-content">
+        <p>
+          As livestock care grew, so did the need for feed. West Meadow
+          became a working hayfield with grass growth, cutting, weather-
+          dependent drying, raking, baling, hauling, and barn storage.
+          Properly harvested hay can feed the existing cattle or be sold
+          as surplus.
+        </p>
+
+        <h3>Haymaking Is Actual Work</h3>
+        <p>
+          We introduced an equipment-rental arrangement through Walt at
+          Farm Equipment. The hay operation connects a tractor, mower,
+          rake, baler, and wagon to genuine changes in the field and to
+          a finite inventory of stored bales.
+        </p>
+        <p>
+          The first version had a problem: the tractor was too blocky,
+          the hay looked flat, and the player couldn't reliably operate
+          the machine. Personal testing caught it immediately.
+        </p>
+
+        <h3>Climbing Into the Driver's Seat</h3>
+        <p>
+          A focused improvement added tractor entry and exit, winter
+          practice driving, a driver's-seat view, and working guided
+          mowing, raking, baling, and hauling passes. The tractor gained
+          more believable wheels, hood, seat, hitch, and implements;
+          the meadow gained dimensional grass, windrows, and bound bales.
+        </p>
+        <p class="gold">
+          The improved tractor experience earned an enthusiastic
+          personal gameplay approval. It was one of those moments when
+          the farm began to feel much more hands-on.
+        </p>
+
+        <h3>Winter Arrives in Revival Creek</h3>
+        <p>
+          During ordinary play, snowfall appeared in the valley and
+          patches of snow settled on the ground. The snowfall later
+          stopped. It was a welcome glimpse of the shared weather system
+          changing the world rather than merely updating a display.
+        </p>
+        <p>
+          The seasons also have practical consequences: the hayfield
+          remains dormant in December. Pete can inspect equipment,
+          practice driving, and manage existing feed, but he cannot
+          manufacture a summer harvest in the middle of winter.
+        </p>
+        <p class="statement">
+          A real season changes more than the scenery.
+          It changes what work can be done.
+        </p>
+      </div>
+    </details>
+
+    <!-- DECEMBER 25 LIVING BOOK -->
+    <details class="week" open>
+      <summary>
+        December 25, 2026<br>
+        The Forgotten Book — A Story That Keeps Writing Itself
+      </summary>
+      <div class="week-content">
+        <p>
+          The idea first described in November has become an actual
+          playable feature: <strong>the Living Book</strong>. It brings the
+          established history of Revival Creek together with verified
+          events from Pete's own life.
+        </p>
+
+        <h3>The Past Meets the Present</h3>
+        <p>
+          Readers can revisit the original story—<em>What Was</em>,
+          <em>What Happened</em>, and <em>What Can Be</em>—then follow
+          Pete's arrival and the chapters created from actual gameplay.
+          In development review, the book used 26 verified facts to form
+          five personal chapters and a community chapter. One of the
+          earliest stories is <em>Rowan Comes Home</em>.
+        </p>
+        <p>
+          The book doesn't reward an action simply for pressing a button.
+          It tries to connect genuine experiences—work, purchases, farming,
+          restoration, and changing seasons—into a readable story. Earlier
+          personal progress is included only where durable records support it.
+        </p>
+
+        <h3>Finding an Old Book</h3>
+        <p>
+          Our first implementation was readable, but looked too clean.
+          The creator wanted something that felt like a forgotten volume
+          found in an old farmhouse: worn chestnut leather, faded gilt,
+          yellowed parchment, foxing, creased pages, and illustrations
+          carrying the character of an earlier time.
+        </p>
+        <p>
+          The redesigned Forgotten Book introduced aged paper, literary
+          typography, original sepia artwork, a weathered cover, and
+          page-turn transitions. The visual change earned a
+          <span class="milestone">“Much better”</span> during personal review.
+        </p>
+
+        <h3>One Continuous Story</h3>
+        <p>
+          One final usability detail mattered: a novel shouldn't stop
+          and make readers select a new tab every time a section ends.
+          The latest build allows uninterrupted forward and backward
+          reading across the town's history, Pete's arrival, personal
+          chapters, community chapters, and a factual homestead overview.
+          The section tabs simply highlight the current part of the story.
+        </p>
+        <p>
+          Reading position is saved. The book ends, for now, with the
+          words: <em>“The next pages are waiting to be written.”</em>
+        </p>
+        <p class="gold">
+          Stage 25.2 has passed focused development checks and is ready
+          for final creator gameplay review. Revival Creek remains
+          in active development.
+        </p>
+        <p class="statement">
+          The town had a past before Pete arrived.
+          The next chapters belong to the life he builds.
+        </p>
+        <p class="muted">Development update: December 25, 2026.</p>
+      </div>
+    </details>
+
 <!-- FUTURE WEEKLY ENTRIES GO HERE -->
 
 
@@ -1525,132 +1811,70 @@
   <!-- DEVELOPMENT STATUS -->
   <section class="card">
     <h2>Development Progress</h2>
+    <p class="gold">As of December 25, 2026</p>
 
-    <p class="gold">As of November 26, 2026</p>
-
-    <h3>Created and Playable</h3>
-
+    <h3>Built and Playable in Development</h3>
     <ul>
-      <li>Rural world, farmhouse, barn, and countryside</li>
-      <li>Growing township and interactive hardware store</li>
-      <li>First-person and third-person player movement</li>
-      <li>Drivable pickup truck and camera options</li>
-      <li>Hands-on construction and wooden fencing</li>
-      <li>Interactive gate and individual structure editing</li>
-      <li>Player-owned homestead property</li>
-      <li>Hardware-store purchasing and player wallet</li>
-      <li>Purchased-material storage and resource use</li>
-      <li>Saving, loading, and construction guidance</li>
+      <li>Integrated Appalachian countryside, approximately 850 metres of creek, rural roads, farmhouse, barn, and expanding town</li>
+      <li>Walkable interiors, drivable pickup, construction, home renovation, and the stocked Community Hardware supply economy</li>
+      <li>Original three-chapter town-history introduction, 15 residential designs, and a two-story Community Hall</li>
+      <li>Paid fence repair, feed delivery, and roadside maintenance with earnings and persistent purchases</li>
+      <li>Chicken coop with purchase, care, eggs, storage, and sale</li>
+      <li>Seasonal garden with cabbage, kale, spinach, carrots, and cold-frame interactions</li>
+      <li>Pantry, root cellar, egg icebox, and limited carrot/kale food preservation</li>
+      <li>Dairy and beef cattle care, milking, growth, and livestock sales, with improved animal models</li>
+      <li>Hog care, cleaning, growth, and livestock sales, with distinct animal models</li>
+      <li>Working hayfield, operable tractor and implements, baling, hauling, loft storage, and cattle-feed integration</li>
+      <li>Real-time daylight and weather presentation, including observed snowfall and ground snow patches</li>
+      <li>The weathered Living Book: historical chapters, verified personal-story chapters, continuous reading, and persistent bookmarks</li>
     </ul>
-    
-<h3>November 15–21 — Environmental and Town Expansion</h3>
-
-<ul>
-  <li>Approximately 850 metres of connected creek sections</li>
-  <li>Expanded Appalachian hillsides and vegetation</li>
-  <li>Three northern agricultural fields</li>
-  <li>Pete's starter cornfield and five visual growth stages</li>
-  <li>Creek County Farm Equipment exterior and displays</li>
-  <li>Revival Motor Sales exterior and sales lot</li>
-  <li>More than 160 Community Hardware merchandise displays</li>
-  <li>Nine buildings with additional historical interior details</li>
-</ul>
-
-<p class="muted">
-  Farming progression, business restoration,
-  and further environmental interactions
-  remain in development.
-</p>
-
-
-<h3>November 22–26 — Community and Story Milestones</h3>
-
-<ul>
-  <li>Two-story Revival Creek Community Hall</li>
-  <li>Five additional commercial properties with interiors</li>
-  <li>Library of 15 distinct residential designs</li>
-  <li>Eli and Walt introduced as conversational characters</li>
-  <li>Expanded Community Hardware clerk dialogue</li>
-  <li>Playable three-chapter opening story</li>
-  <li>Opening story approved through personal gameplay testing</li>
-</ul>
-
-<p class="muted">
-  These milestones represent implemented content
-  and early gameplay. Additional business operations,
-  property assignment, and resident activities
-  remain in development.
-</p>
-
-    <h3>In Development or Planned</h3>
-
-    <ul>
-      <li>Functional farmhouse and barn interiors</li>
-      <li>Home renovations and property customization</li>
-      <li>More farmland, livestock, and crop production</li>
-      <li>Tractors, implements, and additional vehicles</li>
-      <li>Diner restoration and other town businesses</li>
-      <li>More residents, homes, and town employment</li>
-      <li>Expanded supply and trading economy</li>
-      <li>Dynamic weather and changing seasons</li>
-      <li>Optional real-world ZIP-code weather</li>
-      <li>Future shared-world and multiplayer possibilities</li>
-      
-<li>Living Book with evolving player story chapters</li>
-<li>Player house selection and persistent property assignment</li>
-<li>Expanded resident relationships and community storytelling</li>
- </ul>
 
     <p class="muted">
-      Planned features are part of the development vision
-      and should not be considered completed gameplay
-      until implemented and tested.
+      These features have been built and tested in development. Some long-term
+      agricultural progression has been validated with isolated synthetic
+      tests rather than a full real-season playthrough. Stage 25.2 is awaiting
+      final personal gameplay approval.
+    </p>
+
+    <h3>Still in Development or Planned</h3>
+    <ul>
+      <li>Player accounts, automatic assignment of unique home lots, and shared multiplayer residency</li>
+      <li>More complete home and business restoration, reopened businesses, and connected town employment</li>
+      <li>Expanded farming, livestock breeding, food production, and future meat-processing systems</li>
+      <li>Deeper year-round self-sufficiency, animal care, weather effects, and long-term seasonal progression</li>
+      <li>Continued improvements to animal, equipment, and environmental realism</li>
+      <li>More residents, community decisions, and evolving chapters in the Living Book</li>
+      <li>Mobile adaptation, optimization, release preparation, and larger-scale testing</li>
+    </ul>
+    <p class="muted">
+      The long-term shared town is the vision; a live multiplayer service
+      is not yet being represented as completed gameplay.
     </p>
   </section>
 
- 
 <!-- FUTURE PLANS -->
 <section class="card">
-  <h2>Future Plans</h2>
-
+  <h2>Looking Ahead</h2>
   <p>
-    Revival Creek's next stage will focus on bringing
-    more of the town to life through accessible buildings,
-    additional residents, property improvements,
-    and expanded community activities.
+    Revival Creek now has functioning day-to-day work. The next challenges
+    are making its homes and businesses change visibly as residents invest
+    in them, deepening the seasonal farm economy, and connecting personal
+    progress with the recovery of the wider town.
   </p>
-
   <p>
-    Further work will develop farming, crops, livestock,
-    equipment, and the interconnected businesses that
-    support a functioning rural community.
-  </p>
-
-  <p>
-    Environmental development will expand real-time
-    weather beyond the current visual pilots, with
-    persistent conditions that eventually influence
-    land, buildings, farming, and everyday activity.
-  </p>
-
-  <p>
-    The town's history, creek, and character-driven
-    stories will also continue developing, while
-    allowing players the freedom to create their
-    own experience.
+    The Living Book will continue growing alongside the game, using actual
+    recorded experiences rather than invented victories. Player accounts,
+    individually assigned properties, and a genuinely shared multiplayer
+    community remain part of the long-term vision, not released features.
   </p>
 
   <h3>Proposed Purchasing Model</h3>
-
   <p>
-    One model under consideration is a 14-day free
-    experience followed by a one-time $9.99 permanent
-    unlock, with optional expansion content.
+    One model under consideration is a 14-day free experience followed
+    by a one-time $9.99 permanent unlock, with optional expansion content.
   </p>
-
   <p class="muted">
-    These commercial ideas remain proposals, not
-    final pricing or release commitments.
+    These commercial ideas remain proposals, not final pricing or release commitments.
   </p>
 </section>
 
@@ -1677,8 +1901,8 @@
     </p>
 
     
-<a class="button" href="/revival-creek/journey.html">
-  ← Return to Development Journey
+<a class="button" href="/">
+  Return to TOS Creations ↗
 </a>
 
   </section>
