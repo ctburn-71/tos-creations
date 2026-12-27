@@ -8,7 +8,7 @@
   <title>Breakpoint Run Development Journey | TOS Creations</title>
 
   <meta name="description"
-    content="Follow the development journey of Breakpoint Run, a fast-paced urban parkour racing game from TOS Creations.">
+    content="Follow Breakpoint Run's development from the first urban parkour prototype to an evolving, living city, including Unreal Engine, Codex, character movement, and mobile-first plans.">
 
   <style>
     * { box-sizing: border-box; }
@@ -168,9 +168,9 @@
     <h2 class="gold">From an Idea to a City in Motion</h2>
 
     <p>
-      Follow the creation of a fast-paced urban parkour
-      game where every rooftop, street, alley, and obstacle
-      offers a new route toward the finish.
+      Follow the creation of a mobile-first urban parkour game:
+      from the first timed escape and rooftop routes to a more
+      believable city with a life of its own.
     </p>
 
     <p class="statement">
@@ -262,7 +262,7 @@
     </p>
 
     <!-- WEEK 1 -->
-    <details class="week" open>
+    <details class="week">
       <summary>
         Week 1 — November 15–21, 2026
         <br>
@@ -811,7 +811,317 @@
       </div>
     </details>
 
-    <!-- FUTURE WEEKLY ENTRIES GO HERE -->
+
+    <!-- WEEK 2: NOVEMBER 22–28 -->
+    <details class="week">
+      <summary>
+        Week 2 — November 22–28, 2026
+        <br>
+        Giving Downtown an Identity and Bringing Manny Into the City
+      </summary>
+      <div class="week-content">
+
+        <h3>November 24 — Beyond the Repeated Buildings</h3>
+        <p>
+          The first city visual passes had introduced brick shops, offices,
+          rooftop equipment, and a skyline. Yet from the street, too many
+          buildings still seemed to share the same shapes, windows, and
+          colors. More decorations were not solving that problem.
+        </p>
+        <p>
+          Development shifted to architectural identity: a city should look
+          as if different buildings were constructed for different purposes
+          and during different periods, rather than assembled from the same
+          facade over and over again.
+        </p>
+        <p>New visual treatments explored four recognizable building families:</p>
+        <ul>
+          <li>Historic red and brown brick frontages</li>
+          <li>Warm limestone and stone commercial buildings</li>
+          <li>Charcoal, glass, and metal office structures</li>
+          <li>Older industrial and converted warehouse buildings</li>
+        </ul>
+        <p>
+          Store entrances, window proportions, glazing colors, cornices,
+          parapets, awnings, and rooftop details were varied. A bookstore,
+          deli, and bicycle-workshop area received more individual character.
+          One existing bridge was dressed to resemble a steel service walkway,
+          while its proven gameplay collision remained unchanged.
+        </p>
+        <p>
+          The important shift was from adding more objects to making the
+          buildings themselves meaningfully different. The result was still
+          a visual development pass, but downtown was beginning to gain
+          its own identity.
+        </p>
+
+        <h3>November 24 — More Construction, More Selective Testing</h3>
+        <p>
+          Another development lesson emerged as the city expanded: the cost
+          of repeatedly testing previously approved work. Broad collision
+          and actor comparisons had been useful earlier, but running them
+          after every sign, window, or piece of rooftop dressing was not an
+          efficient use of Codex credits.
+        </p>
+        <p>
+          The workflow changed to use focused checks on the surfaces or
+          systems actually affected by each assignment. Larger regression
+          testing would be reserved for changes with meaningful gameplay,
+          collision, integration, or release risk.
+        </p>
+        <p class="gold">
+          The goal became productive construction with reliable, targeted
+          verification—not repeating tests simply because they were available.
+        </p>
+
+        <h3>November 27 — Recovering the Skyline and Cleaning the Storefronts</h3>
+        <p>
+          Before combining the improved city with the third-person runner,
+          a careful inspection found six older green awnings showing through
+          newer storefront work. An earlier skyline package was also absent
+          from the saved environment.
+        </p>
+        <p>
+          Rather than overwriting the approved city, Codex created a separate
+          visual-review map. The older awning instances were hidden there,
+          and a proposed skyline was reconstructed from a verified earlier
+          construction manifest using available building modules.
+        </p>
+        <p>
+          The skyline preview was not treated as the recovered original
+          package. The distinction mattered: preserving the existing work
+          was more important than claiming a perfect restoration.
+        </p>
+        <p>
+          After visual review, the cleaner storefront and surrounding-city
+          treatment were accepted as the next working environment foundation.
+          The city still looked unusually new and spotless, but it was ready
+          for a more important test: playing through it with Manny.
+        </p>
+
+        <h3>November 27–28 — Manny Enters the Improved Downtown</h3>
+        <p>
+          Until this point, much of the detailed city work and the approved
+          third-person parkour systems had lived in separate development maps.
+          They were brought together in a protected integration map named
+          <strong>Lvl_CityTraversal_PlayableCity01</strong>.
+        </p>
+        <p>
+          The integrated version used Manny's third-person camera, approved
+          movement and parkour animation systems, race timer, and necessary
+          safety and collision protections. Earlier maps and temporary test
+          courses were preserved rather than copied indiscriminately into
+          the main city.
+        </p>
+        <p>
+          Initial automated checks could not activate every vault and mantle
+          scenario. Personal gameplay testing provided the answer: sprinting,
+          jumping, vaulting, ledge catching, mantling, rooftop travel, bridge
+          crossings, and completing the race were working in the integrated
+          environment. Sliding was not fully rechecked during that personal
+          run.
+        </p>
+        <p class="gold">
+          For the first time, the improved downtown and the movement system
+          felt like one playable game—not two separate development exercises.
+        </p>
+
+        <h3>November 28 — Trying to Make the City Feel Occupied</h3>
+        <p>
+          The next goal was to give the city evidence of ordinary everyday
+          use. Storefront notices, benches, utility details, sidewalk wear,
+          rooftop maintenance marks, delivery signage, and street fixtures
+          were introduced in bounded passes.
+        </p>
+        <p>
+          Those additions were technically present, but the difference from
+          Manny's normal viewpoint was often difficult to notice. A larger
+          corrective pass then introduced parked vans, curb islands, road
+          markings, bigger storefront displays, and surface variation.
+        </p>
+        <p>
+          The results exposed a new limitation: box-shaped vans, simple green
+          shrubs, and flat-looking street surfaces still resembled prototype
+          assets, even when more of them were placed in the scene.
+        </p>
+        <p>
+          That feedback changed the next priority. Breakpoint Run needed
+          stronger source models and materials, not another collection of
+          small placeholder objects.
+        </p>
+
+        <p class="statement">
+          A city needs more than buildings and routes.
+          It needs believable places, recognizable details,
+          and a reason to exist beyond the race.
+        </p>
+      </div>
+    </details>
+
+    <!-- WEEK 3: NOVEMBER 29–DECEMBER 5 -->
+    <details class="week">
+      <summary>
+        Week 3 — November 29–December 5, 2026
+        <br>
+        Rethinking Asset Quality Before Another Visual Pass
+      </summary>
+      <div class="week-content">
+
+        <h3>Late November — From More Props to Better Assets</h3>
+        <p>
+          A targeted asset audit compared the current city models with the
+          desired realism. Some existing modular storefronts, buildings,
+          utility cabinets, and rooftop equipment could be reused. The
+          vehicle and vegetation placeholders were more limiting: their
+          underlying silhouettes were too simplified to become convincing
+          through additional trim or decoration.
+        </p>
+        <p>
+          Development research turned toward higher-quality vehicle models,
+          architectural pieces, vegetation, and physically based road and
+          pavement materials that could still be optimized for mobile.
+        </p>
+        <p>Free resources considered for a small realism pilot included:</p>
+        <ul>
+          <li>Epic Games' City Sample Vehicles collection, including a delivery van</li>
+          <li>Poly Haven Asphalt 02 for road-surface material research</li>
+          <li>Poly Haven Concrete Pavement for sidewalk and paving materials</li>
+          <li>Selective reusable architecture already present in the project</li>
+        </ul>
+        <p>
+          The plan was deliberately limited to one familiar street corridor,
+          so new assets could be compared from the same third-person camera
+          angle before any citywide replacement.
+        </p>
+
+        <h3>November 28–29 — Fab Acquisition Investigation</h3>
+        <p>
+          The Fab marketplace was opened manually after an initial launcher
+          interaction failed. Epic's free City Sample Vehicles pack was found
+          in the library, but its listing showed Unreal Engine compatibility
+          through version 5.3, while Breakpoint Run was using Unreal Engine
+          5.8.4.
+        </p>
+        <p>
+          That raised a practical question about importing an older asset
+          collection into a newer engine. A separate staging project was
+          considered as the safer way to inspect any selected vehicle before
+          migration into the game.
+        </p>
+        <p>
+          <strong>No completed vehicle-pack download, van import, or realistic
+          material replacement was confirmed at this stage.</strong> The
+          work remained an acquisition and compatibility investigation,
+          not a finished visual upgrade.
+        </p>
+        <p>
+          The central lesson was becoming clearer: the next meaningful
+          improvement needed to be visible while actually playing, not just
+          impressive in an inventory of assets added.
+        </p>
+
+        <p class="statement">
+          Better source assets—and careful mobile optimization—will matter
+          more than another hundred decorative objects.
+        </p>
+      </div>
+    </details>
+
+    <!-- LATEST UPDATE: NO DEVELOPMENT CLAIMS ARE INVENTED FOR THE INTERVENING WEEKS -->
+    <details class="week" open>
+      <summary>
+        Week 7 — December 27, 2026–January 2, 2027
+        <br>
+        A New Direction: Building a Living City
+      </summary>
+      <div class="week-content">
+
+        <h3>December 27 — A City That Lives Beyond the Race</h3>
+        <p>
+          The direction of Breakpoint Run took another important step.
+          Up to this point, almost every design conversation had revolved
+          around streets to sprint through, rooftops to cross, walls to run
+          along, and objects to avoid.
+        </p>
+        <p>
+          Those are essential to the gameplay, but they are not enough to
+          make the setting feel real. The city should have an everyday life
+          of its own—even when Manny stops moving.
+        </p>
+        <p>
+          The renewed vision includes people walking to work or shopping,
+          someone taking a dog for a walk, a food truck serving customers,
+          neighbors talking outside storefronts, and restrained background
+          street activity. Not every person, dog, or parked vehicle should
+          exist as an obstacle to the player.
+        </p>
+        <p class="gold">
+          Breakpoint Run should feel like a real city in which a race happens,
+          not a racecourse disguised as a city.
+        </p>
+
+        <h3>Planning the First Living Neighborhood</h3>
+        <p>
+          A larger, coordinated development assignment was outlined to
+          bring several connected ideas together, rather than stopping after
+          every small sidewalk detail. Its proposed first district includes:
+        </p>
+        <ul>
+          <li>A small, varied set of pedestrians with simple walking and idle routines</li>
+          <li>A dog-walking pair, if appropriate compatible character and animal assets are available</li>
+          <li>A believable food-truck corner with waiting customers and nearby activity</li>
+          <li>Occasional sitting, browsing, chatting, and crossing behavior</li>
+          <li>Restrained local ambience such as footsteps, distant traffic, and neighborhood sounds</li>
+          <li>Lightweight animation and navigation appropriate for future phones</li>
+        </ul>
+        <p>
+          This plan does not call for a dense simulated metropolis. A few
+          convincing characters acting naturally could contribute more
+          to the atmosphere than a large crowd of synchronized placeholders.
+        </p>
+
+        <h3>Choosing the Right People Before Populating the Streets</h3>
+        <p>
+          Codex began investigating free character options on Fab. The
+          important requirements are believable civilian appearances,
+          usable walking and idle animations, manageable complexity,
+          compatible licensing, and a practical path to Unreal Engine 5.8.4.
+        </p>
+        <p>
+          Character selection and configuration are still in progress.
+          The available development information does not yet confirm a
+          finished pedestrian population, a working dog walker, or an
+          imported food truck in the playable city.
+        </p>
+        <p>
+          The next step is to establish suitable visual assets and test
+          a small set of natural everyday behaviors before expanding
+          further. The approved racing and parkour experience must remain
+          intact as the world around it becomes more active.
+        </p>
+
+        <h3>Keeping Development Productive</h3>
+        <p>
+          The workflow is also evolving. Rather than requesting dozens of
+          tiny visual adjustments with broad automated checks after each,
+          future assignments will aim for larger, coherent pieces of work,
+          backed by focused, risk-appropriate tests.
+        </p>
+        <p>
+          The goal remains the same as on the first development day:
+          build something genuinely enjoyable, review it in the game,
+          preserve the parts that work, and improve what does not.
+        </p>
+
+        <p class="statement">
+          The next milestone is not another obstacle.
+          It is seeing the city carry on around the runner.
+        </p>
+      </div>
+    </details>
+
+    <!-- ADD NEW DATED WEEKLY ENTRIES ABOVE THIS LINE -->
+
 
   </section>
 
@@ -820,43 +1130,47 @@
 <section class="card">
   <h2>Development Progress</h2>
 
-  <p class="gold">As of November 18, 2026</p>
+  <p class="gold">As of December 27, 2026</p>
 
-  <h3>Completed or Implemented in the Current Prototype</h3>
-
+  <h3>Implemented in the Playable Prototype</h3>
   <ul>
-    <li>Four-block city with multiple traversal routes</li>
-    <li>Architectural visual passes across the playable city</li>
-    <li>Initial surrounding skyline and environmental detail</li>
-    <li>Visible third-person runner with follow camera</li>
-    <li>Sprinting, jumping, crouching, and sliding</li>
-    <li>Vaulting, ledge catching, and mantling</li>
-    <li>Provisional wall-running on both sides</li>
-    <li>Character and parkour animations</li>
-    <li>Race timer, start, and finish detection</li>
-    <li>Collision repairs and out-of-bounds recovery</li>
-    <li>Migration to the 32 GB development Mac</li>
-    <li>Codex MCP integration restored after migration</li>
+    <li>Four-block city with ground-level, rooftop, and connected traversal routes</li>
+    <li>Multiple rounds of architectural, storefront, skyline, and environmental improvements</li>
+    <li>PlayableCity01 combining improved downtown visuals with Manny's third-person gameplay</li>
+    <li>Visible third-person runner, follow camera, and refined look sensitivity</li>
+    <li>Sprinting, jumping, crouching, sliding, vaulting, ledge catching, and mantling</li>
+    <li>Provisional left- and right-side wall-running in designated test lanes</li>
+    <li>Animation passes for running, crouch-walking, sliding, vaulting, and mantling</li>
+    <li>Race start, elapsed timer, finish detection, and time lock</li>
+    <li>Targeted building collision repair and out-of-bounds recovery</li>
+    <li>Migration to the 32 GB development Mac and restored Unreal–Codex connection</li>
   </ul>
 
-  <h3>Continuing Development</h3>
-
+  <h3>Current Visual and World-Building Work</h3>
   <ul>
-    <li>Improving city realism and atmosphere</li>
-    <li>Refining provisional parkour animations</li>
-    <li>Expanding and validating wall-running opportunities</li>
-    <li>Connecting streets, rooftops, and vertical routes</li>
-    <li>Developing intuitive touchscreen controls</li>
-    <li>Optimizing graphics and performance for mobile</li>
-    <li>Testing on physical iPhone and Android devices</li>
+    <li>Replacing stylized vehicle, vegetation, and surface placeholders with more convincing assets</li>
+    <li>Investigating suitable free civilian character assets and animation compatibility</li>
+    <li>Planning the first living district with pedestrians and everyday routines</li>
+    <li>Designing a dog walker, food-truck corner, and subtle ambient neighborhood activity</li>
+    <li>Retaining parkour readability while making the city feel independent of the race</li>
+  </ul>
+
+  <h3>Not Yet Confirmed or Still Planned</h3>
+  <ul>
+    <li>Completed realistic vehicle import and replacement in the game</li>
+    <li>Fully functioning pedestrian, dog-walking, and food-truck scenes</li>
+    <li>Citywide wall-running on ordinary buildings</li>
+    <li>Final authored parkour animation quality</li>
+    <li>Touchscreen control implementation and physical iPhone/Android builds</li>
+    <li>Measured graphics and gameplay performance on mobile devices</li>
   </ul>
 
   <p class="muted">
-    Breakpoint Run remains an early playable prototype.
-    Implemented movement systems and visual pilots
-    will continue to be refined and tested.
-    Mobile performance has not yet been validated
-    on physical phones.
+    Breakpoint Run remains a playable development prototype, not a released
+    mobile game. Some movements have been personally playtested; other
+    features and visual systems remain provisional. Asset evaluation and
+    living-city work are ongoing, and mobile device performance has not
+    yet been established.
   </p>
 </section>
 
@@ -867,43 +1181,43 @@
   <h2>Future Plans</h2>
 
   <p>
-    Breakpoint Run's next stages will continue
-    refining the experience of racing through
-    a believable modern city.
+    The next chapter is about making Breakpoint Run's downtown believable
+    beyond its parkour routes. Streets will gradually gain the ordinary
+    routines and recognizable activity of a functioning neighborhood.
   </p>
 
   <p>
-    Development will focus on improving the
-    realism of character animations, expanding
-    wall-running opportunities, and making
-    movement between streets, rooftops,
-    and vertical routes increasingly fluid.
+    Once suitable assets have been reviewed, development will begin with
+    a small number of civilian pedestrians, realistic walking and idle
+    movements, and natural interactions with storefronts and sidewalks.
+    A dog walker and a food-truck gathering area are planned, but are not
+    yet confirmed as completed game features.
   </p>
 
   <p>
-    Architectural improvements will continue
-    throughout the city while preserving the
-    alternate routes and obstacles that make
-    each race interesting.
+    Stronger building materials, vehicles, vegetation, storefront depth,
+    and city sound will contribute to immersion. Each improvement must
+    remain appropriate for a mobile-first game, without turning the city
+    into an overly expensive simulation.
   </p>
 
   <p>
-    Mobile remains the primary platform focus.
-    Touchscreen controls, graphics optimization,
-    and physical-device testing are important
-    upcoming milestones.
+    The approved parkour foundation will continue to evolve: more fluid
+    animations, practical wall-running opportunities, dependable connections
+    between streets and rooftops, and intuitive landscape touchscreen
+    controls for iPhone and Android.
   </p>
 
   <p>
-    Each improvement will be implemented,
-    tested, and reviewed before becoming
-    part of the larger gameplay experience.
+    Development will favor meaningful, coordinated improvements and
+    focused verification rather than repeating broad test suites after
+    every visual adjustment. Physical-device testing remains essential
+    before mobile performance or release readiness can be claimed.
   </p>
 
   <p class="statement">
-    The challenge is not simply to finish.
-    It is to learn the city, discover faster
-    routes, and improve with every attempt.
+    The city should have a life of its own.
+    The player simply chooses how to race through it.
   </p>
 </section>
 
@@ -914,16 +1228,15 @@
     <h2>Every Second. Every Decision. Every Escape.</h2>
 
     <p>
-      Breakpoint Run is being built one
-      tested milestone at a time, with
-      the goal of making speed, freedom
-      of movement, and route choice
-      genuinely enjoyable.
+      Breakpoint Run is being built through gameplay experiments,
+      visual reviews, personal playtests, and carefully scoped
+      development milestones. The goal is responsive parkour inside
+      a believable city that keeps living beyond the race.
     </p>
 
     <p class="statement">
-      The city is the challenge.
-      Your route makes the difference.
+      A living city. Countless routes.
+      Every second is your own.
     </p>
 
     <a class="button" href="/">
@@ -934,7 +1247,7 @@
   <footer>
     © 2026 TOS Creations · Apps Made Personal
     <br>
-    Breakpoint Run — Development Journal
+    Breakpoint Run — Development Journal · Updated December 27, 2026
   </footer>
 
 </main>
