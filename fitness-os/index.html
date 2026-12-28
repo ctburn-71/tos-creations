@@ -37,6 +37,12 @@ header a, footer a {
   color: var(--accent);
   text-decoration: none;
 }
+  header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
 
 .hero {
   text-align: center;
@@ -104,9 +110,13 @@ footer {
 
 <body>
 
-<header>
-  <a href="../">← TOS Creations Home</a>
-</header>
+ <header>
+    <a href="../" aria-label="Return to TOS Creations homepage">← TOS Creations Home</a>
+    <div class="wordmark">TOS <span>CREATIONS</span></div>
+    
+<a href="privacy.html">Privacy Policy →</a>
+
+  </header>
 
 <section class="hero">
   <img src="../fitness-os-icon.png" alt="Fitness OS app icon">
