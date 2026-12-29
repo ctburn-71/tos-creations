@@ -26,6 +26,12 @@ header {
   padding:24px 8%;
   border-bottom:1px solid #ffffff20;
 }
+  header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
 a { color:var(--accent); }
 header a { text-decoration:none; font-weight:700; }
 .hero {
@@ -81,9 +87,14 @@ footer {
 </head>
 <body>
 
-<header>
-<a href="../">← TOS Creations Home</a>
-</header>
+ <header>
+    <a href="../" aria-label="Return to TOS Creations homepage">← TOS Creations Home</a>
+    <div class="wordmark">TOS <span>CREATIONS</span></div>
+    
+<a href="privacy.html">Privacy Policy →</a>
+
+  </header>
+
 
 <section class="hero">
 <img src="../music-os-icon.png" alt="My Music OS app icon">
