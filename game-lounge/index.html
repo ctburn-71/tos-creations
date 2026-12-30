@@ -41,6 +41,12 @@ header a {
   text-decoration:none;
   font-weight:600;
 }
+  header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
 
 main {
   max-width:950px;
@@ -177,10 +183,13 @@ footer {
 
 <body>
 
-<header>
-  <a href="../">← Return to TOS Creations</a>
-</header>
+ <header>
+    <a href="../" aria-label="Return to TOS Creations homepage">← TOS Creations Home</a>
+    <div class="wordmark">TOS <span>CREATIONS</span></div>
+    
+<a href="privacy.html">Privacy Policy →</a>
 
+  </header>
 <main>
 
   <div class="hero">
